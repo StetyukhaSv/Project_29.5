@@ -402,3 +402,1648 @@
   <message>The application is finished</message>
 </record>
 </log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-12-10T16:18:46.057011Z</date>
+  <millis>1765383526057</millis>
+  <nanos>11000</nanos>
+  <sequence>0</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is running</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:46.127822300Z</date>
+  <millis>1765383526127</millis>
+  <nanos>822300</nanos>
+  <sequence>1</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.105453Z</date>
+  <millis>1765383527105</millis>
+  <nanos>453000</nanos>
+  <sequence>2</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.110536400Z</date>
+  <millis>1765383527110</millis>
+  <nanos>536400</nanos>
+  <sequence>3</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.142422200Z</date>
+  <millis>1765383527142</millis>
+  <nanos>422200</nanos>
+  <sequence>4</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.144416900Z</date>
+  <millis>1765383527144</millis>
+  <nanos>416900</nanos>
+  <sequence>5</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics started</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.152047Z</date>
+  <millis>1765383527152</millis>
+  <nanos>47000</nanos>
+  <sequence>6</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics finished</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.153044200Z</date>
+  <millis>1765383527153</millis>
+  <nanos>44200</nanos>
+  <sequence>7</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Started writing in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.324253Z</date>
+  <millis>1765383527324</millis>
+  <nanos>253000</nanos>
+  <sequence>8</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Writing in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.326282200Z</date>
+  <millis>1765383527326</millis>
+  <nanos>282200</nanos>
+  <sequence>9</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>INFO</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling started</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.333229900Z</date>
+  <millis>1765383527333</millis>
+  <nanos>229900</nanos>
+  <sequence>10</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>SEVERE</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling failed</message>
+  <exception>
+    <message>javax.xml.bind.JAXBException: Implementation of JAXB-API has not been found on module path or classpath.
+ - with linked exception:
+[java.lang.ClassNotFoundException: com.sun.xml.internal.bind.v2.ContextFactory]</message>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>newInstance</method>
+      <line>278</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>find</method>
+      <line>421</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>721</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>662</line>
+    </frame>
+    <frame>
+      <class>org.example.XmlWriter</class>
+      <method>generateXmlReq</method>
+      <line>26</line>
+    </frame>
+    <frame>
+      <class>org.example.Main</class>
+      <method>main</method>
+      <line>79</line>
+    </frame>
+  </exception>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.336221300Z</date>
+  <millis>1765383527336</millis>
+  <nanos>221300</nanos>
+  <sequence>11</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing started</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.337218700Z</date>
+  <millis>1765383527337</millis>
+  <nanos>218700</nanos>
+  <sequence>12</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>Directory created successfully</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.397876800Z</date>
+  <millis>1765383527397</millis>
+  <nanos>876800</nanos>
+  <sequence>13</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing finished successfully</message>
+</record>
+<record>
+  <date>2025-12-10T16:18:47.397876800Z</date>
+  <millis>1765383527397</millis>
+  <nanos>876800</nanos>
+  <sequence>14</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is finished</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-12-10T16:22:01.976961900Z</date>
+  <millis>1765383721976</millis>
+  <nanos>961900</nanos>
+  <sequence>0</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is running</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:02.018850100Z</date>
+  <millis>1765383722018</millis>
+  <nanos>850100</nanos>
+  <sequence>1</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:02.804748200Z</date>
+  <millis>1765383722804</millis>
+  <nanos>748200</nanos>
+  <sequence>2</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:02.810760300Z</date>
+  <millis>1765383722810</millis>
+  <nanos>760300</nanos>
+  <sequence>3</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:02.843674300Z</date>
+  <millis>1765383722843</millis>
+  <nanos>674300</nanos>
+  <sequence>4</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:02.844669400Z</date>
+  <millis>1765383722844</millis>
+  <nanos>669400</nanos>
+  <sequence>5</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics started</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:02.850652800Z</date>
+  <millis>1765383722850</millis>
+  <nanos>652800</nanos>
+  <sequence>6</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics finished</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:02.851650200Z</date>
+  <millis>1765383722851</millis>
+  <nanos>650200</nanos>
+  <sequence>7</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Started writing in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:02.964321700Z</date>
+  <millis>1765383722964</millis>
+  <nanos>321700</nanos>
+  <sequence>8</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Writing in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:02.966316100Z</date>
+  <millis>1765383722966</millis>
+  <nanos>316100</nanos>
+  <sequence>9</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>INFO</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling started</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:02.971334600Z</date>
+  <millis>1765383722971</millis>
+  <nanos>334600</nanos>
+  <sequence>10</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>SEVERE</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling failed</message>
+  <exception>
+    <message>javax.xml.bind.JAXBException: Implementation of JAXB-API has not been found on module path or classpath.
+ - with linked exception:
+[java.lang.ClassNotFoundException: com.sun.xml.internal.bind.v2.ContextFactory]</message>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>newInstance</method>
+      <line>278</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>find</method>
+      <line>421</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>721</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>662</line>
+    </frame>
+    <frame>
+      <class>org.example.XmlWriter</class>
+      <method>generateXmlReq</method>
+      <line>26</line>
+    </frame>
+    <frame>
+      <class>org.example.Main</class>
+      <method>main</method>
+      <line>79</line>
+    </frame>
+  </exception>
+</record>
+<record>
+  <date>2025-12-10T16:22:02.973297100Z</date>
+  <millis>1765383722973</millis>
+  <nanos>297100</nanos>
+  <sequence>11</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing started</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:03.026157Z</date>
+  <millis>1765383723026</millis>
+  <nanos>157000</nanos>
+  <sequence>12</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing finished successfully</message>
+</record>
+<record>
+  <date>2025-12-10T16:22:03.027154500Z</date>
+  <millis>1765383723027</millis>
+  <nanos>154500</nanos>
+  <sequence>13</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is finished</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-12-10T16:25:16.377205400Z</date>
+  <millis>1765383916377</millis>
+  <nanos>205400</nanos>
+  <sequence>0</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is running</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:16.422085600Z</date>
+  <millis>1765383916422</millis>
+  <nanos>85600</nanos>
+  <sequence>1</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.198010900Z</date>
+  <millis>1765383917198</millis>
+  <nanos>10900</nanos>
+  <sequence>2</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.203996200Z</date>
+  <millis>1765383917203</millis>
+  <nanos>996200</nanos>
+  <sequence>3</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.238901200Z</date>
+  <millis>1765383917238</millis>
+  <nanos>901200</nanos>
+  <sequence>4</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.240896300Z</date>
+  <millis>1765383917240</millis>
+  <nanos>896300</nanos>
+  <sequence>5</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics started</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.246879800Z</date>
+  <millis>1765383917246</millis>
+  <nanos>879800</nanos>
+  <sequence>6</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics finished</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.247878300Z</date>
+  <millis>1765383917247</millis>
+  <nanos>878300</nanos>
+  <sequence>7</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Started writing in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.364565300Z</date>
+  <millis>1765383917364</millis>
+  <nanos>565300</nanos>
+  <sequence>8</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Writing in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.366560100Z</date>
+  <millis>1765383917366</millis>
+  <nanos>560100</nanos>
+  <sequence>9</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>INFO</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling started</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.371546300Z</date>
+  <millis>1765383917371</millis>
+  <nanos>546300</nanos>
+  <sequence>10</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>SEVERE</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling failed</message>
+  <exception>
+    <message>javax.xml.bind.JAXBException: Implementation of JAXB-API has not been found on module path or classpath.
+ - with linked exception:
+[java.lang.ClassNotFoundException: com.sun.xml.internal.bind.v2.ContextFactory]</message>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>newInstance</method>
+      <line>278</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>find</method>
+      <line>421</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>721</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>662</line>
+    </frame>
+    <frame>
+      <class>org.example.XmlWriter</class>
+      <method>generateXmlReq</method>
+      <line>26</line>
+    </frame>
+    <frame>
+      <class>org.example.Main</class>
+      <method>main</method>
+      <line>79</line>
+    </frame>
+  </exception>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.373541600Z</date>
+  <millis>1765383917373</millis>
+  <nanos>541600</nanos>
+  <sequence>11</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing started</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.436372800Z</date>
+  <millis>1765383917436</millis>
+  <nanos>372800</nanos>
+  <sequence>12</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing finished successfully</message>
+</record>
+<record>
+  <date>2025-12-10T16:25:17.436372800Z</date>
+  <millis>1765383917436</millis>
+  <nanos>372800</nanos>
+  <sequence>13</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is finished</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-12-10T16:31:05.799918Z</date>
+  <millis>1765384265799</millis>
+  <nanos>918000</nanos>
+  <sequence>0</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is running</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:05.840808400Z</date>
+  <millis>1765384265840</millis>
+  <nanos>808400</nanos>
+  <sequence>1</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.588807900Z</date>
+  <millis>1765384266588</millis>
+  <nanos>807900</nanos>
+  <sequence>2</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.593822700Z</date>
+  <millis>1765384266593</millis>
+  <nanos>822700</nanos>
+  <sequence>3</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.624741900Z</date>
+  <millis>1765384266624</millis>
+  <nanos>741900</nanos>
+  <sequence>4</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.626720500Z</date>
+  <millis>1765384266626</millis>
+  <nanos>720500</nanos>
+  <sequence>5</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics started</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.631693800Z</date>
+  <millis>1765384266631</millis>
+  <nanos>693800</nanos>
+  <sequence>6</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics finished</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.633689Z</date>
+  <millis>1765384266633</millis>
+  <nanos>689000</nanos>
+  <sequence>7</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Started writing in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.745722400Z</date>
+  <millis>1765384266745</millis>
+  <nanos>722400</nanos>
+  <sequence>8</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Writing in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.747717500Z</date>
+  <millis>1765384266747</millis>
+  <nanos>717500</nanos>
+  <sequence>9</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>INFO</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling started</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.752704200Z</date>
+  <millis>1765384266752</millis>
+  <nanos>704200</nanos>
+  <sequence>10</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>SEVERE</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling failed</message>
+  <exception>
+    <message>javax.xml.bind.JAXBException: Implementation of JAXB-API has not been found on module path or classpath.
+ - with linked exception:
+[java.lang.ClassNotFoundException: com.sun.xml.internal.bind.v2.ContextFactory]</message>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>newInstance</method>
+      <line>278</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>find</method>
+      <line>421</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>721</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>662</line>
+    </frame>
+    <frame>
+      <class>org.example.XmlWriter</class>
+      <method>generateXmlReq</method>
+      <line>37</line>
+    </frame>
+    <frame>
+      <class>org.example.Main</class>
+      <method>main</method>
+      <line>79</line>
+    </frame>
+  </exception>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.754698800Z</date>
+  <millis>1765384266754</millis>
+  <nanos>698800</nanos>
+  <sequence>11</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing started</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.807558600Z</date>
+  <millis>1765384266807</millis>
+  <nanos>558600</nanos>
+  <sequence>12</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing finished successfully</message>
+</record>
+<record>
+  <date>2025-12-10T16:31:06.808555200Z</date>
+  <millis>1765384266808</millis>
+  <nanos>555200</nanos>
+  <sequence>13</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is finished</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-12-10T16:37:57.304934200Z</date>
+  <millis>1765384677304</millis>
+  <nanos>934200</nanos>
+  <sequence>0</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is running</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:57.345824700Z</date>
+  <millis>1765384677345</millis>
+  <nanos>824700</nanos>
+  <sequence>1</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.087840900Z</date>
+  <millis>1765384678087</millis>
+  <nanos>840900</nanos>
+  <sequence>2</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.092827300Z</date>
+  <millis>1765384678092</millis>
+  <nanos>827300</nanos>
+  <sequence>3</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.125739100Z</date>
+  <millis>1765384678125</millis>
+  <nanos>739100</nanos>
+  <sequence>4</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.126736400Z</date>
+  <millis>1765384678126</millis>
+  <nanos>736400</nanos>
+  <sequence>5</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics started</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.131723300Z</date>
+  <millis>1765384678131</millis>
+  <nanos>723300</nanos>
+  <sequence>6</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics finished</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.132720700Z</date>
+  <millis>1765384678132</millis>
+  <nanos>720700</nanos>
+  <sequence>7</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Started writing in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.243396400Z</date>
+  <millis>1765384678243</millis>
+  <nanos>396400</nanos>
+  <sequence>8</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Writing in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.245359200Z</date>
+  <millis>1765384678245</millis>
+  <nanos>359200</nanos>
+  <sequence>9</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>INFO</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling started</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.250369700Z</date>
+  <millis>1765384678250</millis>
+  <nanos>369700</nanos>
+  <sequence>10</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>SEVERE</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling failed</message>
+  <exception>
+    <message>javax.xml.bind.JAXBException: Implementation of JAXB-API has not been found on module path or classpath.
+ - with linked exception:
+[java.lang.ClassNotFoundException: com.sun.xml.internal.bind.v2.ContextFactory]</message>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>newInstance</method>
+      <line>278</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>find</method>
+      <line>421</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>721</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>662</line>
+    </frame>
+    <frame>
+      <class>org.example.XmlWriter</class>
+      <method>generateXmlReq</method>
+      <line>36</line>
+    </frame>
+    <frame>
+      <class>org.example.Main</class>
+      <method>main</method>
+      <line>79</line>
+    </frame>
+  </exception>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.252368900Z</date>
+  <millis>1765384678252</millis>
+  <nanos>368900</nanos>
+  <sequence>11</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing started</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.308190300Z</date>
+  <millis>1765384678308</millis>
+  <nanos>190300</nanos>
+  <sequence>12</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing finished successfully</message>
+</record>
+<record>
+  <date>2025-12-10T16:37:58.308190300Z</date>
+  <millis>1765384678308</millis>
+  <nanos>190300</nanos>
+  <sequence>13</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is finished</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-12-10T16:49:08.012159300Z</date>
+  <millis>1765385348012</millis>
+  <nanos>159300</nanos>
+  <sequence>0</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is running</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:08.055044300Z</date>
+  <millis>1765385348055</millis>
+  <nanos>44300</nanos>
+  <sequence>1</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:08.810025100Z</date>
+  <millis>1765385348810</millis>
+  <nanos>25100</nanos>
+  <sequence>2</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:08.814793200Z</date>
+  <millis>1765385348814</millis>
+  <nanos>793200</nanos>
+  <sequence>3</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:08.846708700Z</date>
+  <millis>1765385348846</millis>
+  <nanos>708700</nanos>
+  <sequence>4</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:08.848675400Z</date>
+  <millis>1765385348848</millis>
+  <nanos>675400</nanos>
+  <sequence>5</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics started</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:08.854687300Z</date>
+  <millis>1765385348854</millis>
+  <nanos>687300</nanos>
+  <sequence>6</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics finished</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:08.855656700Z</date>
+  <millis>1765385348855</millis>
+  <nanos>656700</nanos>
+  <sequence>7</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Started writing in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:08.969380600Z</date>
+  <millis>1765385348969</millis>
+  <nanos>380600</nanos>
+  <sequence>8</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Writing in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:08.971375500Z</date>
+  <millis>1765385348971</millis>
+  <nanos>375500</nanos>
+  <sequence>9</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>INFO</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling started</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:08.976358Z</date>
+  <millis>1765385348976</millis>
+  <nanos>358000</nanos>
+  <sequence>10</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>SEVERE</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling failed</message>
+  <exception>
+    <message>javax.xml.bind.JAXBException: Implementation of JAXB-API has not been found on module path or classpath.
+ - with linked exception:
+[java.lang.ClassNotFoundException: com.sun.xml.internal.bind.v2.ContextFactory]</message>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>newInstance</method>
+      <line>278</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>find</method>
+      <line>421</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>721</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>662</line>
+    </frame>
+    <frame>
+      <class>org.example.XmlWriter</class>
+      <method>generateXmlReq</method>
+      <line>25</line>
+    </frame>
+    <frame>
+      <class>org.example.Main</class>
+      <method>main</method>
+      <line>79</line>
+    </frame>
+  </exception>
+</record>
+<record>
+  <date>2025-12-10T16:49:08.978327900Z</date>
+  <millis>1765385348978</millis>
+  <nanos>327900</nanos>
+  <sequence>11</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing started</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:09.036649400Z</date>
+  <millis>1765385349036</millis>
+  <nanos>649400</nanos>
+  <sequence>12</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing finished successfully</message>
+</record>
+<record>
+  <date>2025-12-10T16:49:09.036649400Z</date>
+  <millis>1765385349036</millis>
+  <nanos>649400</nanos>
+  <sequence>13</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is finished</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-12-10T16:53:59.989779300Z</date>
+  <millis>1765385639989</millis>
+  <nanos>779300</nanos>
+  <sequence>0</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is running</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:00.031666900Z</date>
+  <millis>1765385640031</millis>
+  <nanos>666900</nanos>
+  <sequence>1</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:00.787645900Z</date>
+  <millis>1765385640787</millis>
+  <nanos>645900</nanos>
+  <sequence>2</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:00.793779Z</date>
+  <millis>1765385640793</millis>
+  <nanos>779000</nanos>
+  <sequence>3</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:00.827683900Z</date>
+  <millis>1765385640827</millis>
+  <nanos>683900</nanos>
+  <sequence>4</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:00.828658100Z</date>
+  <millis>1765385640828</millis>
+  <nanos>658100</nanos>
+  <sequence>5</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics started</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:00.834669100Z</date>
+  <millis>1765385640834</millis>
+  <nanos>669100</nanos>
+  <sequence>6</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics finished</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:00.835666800Z</date>
+  <millis>1765385640835</millis>
+  <nanos>666800</nanos>
+  <sequence>7</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Started writing in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:00.947821600Z</date>
+  <millis>1765385640947</millis>
+  <nanos>821600</nanos>
+  <sequence>8</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Writing in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:00.949815700Z</date>
+  <millis>1765385640949</millis>
+  <nanos>815700</nanos>
+  <sequence>9</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>INFO</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling started</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:00.954803Z</date>
+  <millis>1765385640954</millis>
+  <nanos>803000</nanos>
+  <sequence>10</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>SEVERE</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling failed</message>
+  <exception>
+    <message>javax.xml.bind.JAXBException: Implementation of JAXB-API has not been found on module path or classpath.
+ - with linked exception:
+[java.lang.ClassNotFoundException: com.sun.xml.internal.bind.v2.ContextFactory]</message>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>newInstance</method>
+      <line>278</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.ContextFinder</class>
+      <method>find</method>
+      <line>421</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>721</line>
+    </frame>
+    <frame>
+      <class>javax.xml.bind.JAXBContext</class>
+      <method>newInstance</method>
+      <line>662</line>
+    </frame>
+    <frame>
+      <class>org.example.XmlWriter</class>
+      <method>generateXmlReq</method>
+      <line>25</line>
+    </frame>
+    <frame>
+      <class>org.example.Main</class>
+      <method>main</method>
+      <line>79</line>
+    </frame>
+  </exception>
+</record>
+<record>
+  <date>2025-12-10T16:54:00.956797100Z</date>
+  <millis>1765385640956</millis>
+  <nanos>797100</nanos>
+  <sequence>11</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing started</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:01.012650300Z</date>
+  <millis>1765385641012</millis>
+  <nanos>650300</nanos>
+  <sequence>12</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing finished successfully</message>
+</record>
+<record>
+  <date>2025-12-10T16:54:01.013648800Z</date>
+  <millis>1765385641013</millis>
+  <nanos>648800</nanos>
+  <sequence>13</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is finished</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-12-10T17:05:25.374693400Z</date>
+  <millis>1765386325374</millis>
+  <nanos>693400</nanos>
+  <sequence>0</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is running</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:25.416580700Z</date>
+  <millis>1765386325416</millis>
+  <nanos>580700</nanos>
+  <sequence>1</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.188516500Z</date>
+  <millis>1765386326188</millis>
+  <nanos>516500</nanos>
+  <sequence>2</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsStudents</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.193502800Z</date>
+  <millis>1765386326193</millis>
+  <nanos>502800</nanos>
+  <sequence>3</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Started reading in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.225446200Z</date>
+  <millis>1765386326225</millis>
+  <nanos>446200</nanos>
+  <sequence>4</sequence>
+  <logger>org.example.Xls.XlsReader</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsReader</class>
+  <method>readXlsUniversities</method>
+  <thread>1</thread>
+  <message>Reading in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.227627600Z</date>
+  <millis>1765386326227</millis>
+  <nanos>627600</nanos>
+  <sequence>5</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics started</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.232644900Z</date>
+  <millis>1765386326232</millis>
+  <nanos>644900</nanos>
+  <sequence>6</sequence>
+  <logger>org.example.StatisticsUtil</logger>
+  <level>INFO</level>
+  <class>org.example.StatisticsUtil</class>
+  <method>createStatisticsList</method>
+  <thread>1</thread>
+  <message>Statistics finished</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.233644200Z</date>
+  <millis>1765386326233</millis>
+  <nanos>644200</nanos>
+  <sequence>7</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Started writing in Excel format</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.347670800Z</date>
+  <millis>1765386326347</millis>
+  <nanos>670800</nanos>
+  <sequence>8</sequence>
+  <logger>org.example.Xls.XlsWriter</logger>
+  <level>INFO</level>
+  <class>org.example.Xls.XlsWriter</class>
+  <method>statisticsWriter</method>
+  <thread>1</thread>
+  <message>Writing in Excel format completed</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.349665300Z</date>
+  <millis>1765386326349</millis>
+  <nanos>665300</nanos>
+  <sequence>9</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>INFO</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling started</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.497654700Z</date>
+  <millis>1765386326497</millis>
+  <nanos>654700</nanos>
+  <sequence>10</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>INFO</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>Directory created successfully</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.507628Z</date>
+  <millis>1765386326507</millis>
+  <nanos>628000</nanos>
+  <sequence>11</sequence>
+  <logger>org.example.XmlWriter</logger>
+  <level>INFO</level>
+  <class>org.example.XmlWriter</class>
+  <method>generateXmlReq</method>
+  <thread>1</thread>
+  <message>XML marshalling finished successfully</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.508621100Z</date>
+  <millis>1765386326508</millis>
+  <nanos>621100</nanos>
+  <sequence>12</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing started</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.544527900Z</date>
+  <millis>1765386326544</millis>
+  <nanos>527900</nanos>
+  <sequence>13</sequence>
+  <logger>org.example.JsonWriter</logger>
+  <level>INFO</level>
+  <class>org.example.JsonWriter</class>
+  <method>writeJsonReq</method>
+  <thread>1</thread>
+  <message>JSON writing finished successfully</message>
+</record>
+<record>
+  <date>2025-12-10T17:05:26.545499200Z</date>
+  <millis>1765386326545</millis>
+  <nanos>499200</nanos>
+  <sequence>14</sequence>
+  <logger>org.example.Main</logger>
+  <level>INFO</level>
+  <class>org.example.Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>The application is finished</message>
+</record>
+</log>

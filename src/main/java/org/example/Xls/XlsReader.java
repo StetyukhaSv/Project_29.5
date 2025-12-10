@@ -1,11 +1,10 @@
 package org.example.Xls;
 
-
 import org.apache.poi.ss.usermodel.Row;
 import org.apache.poi.xssf.usermodel.XSSFSheet;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 import org.example.Student;
-import org.example.StudyProfile;
+import org.example.Enum.StudyProfile;
 import org.example.University;
 
 import java.io.FileInputStream;
@@ -21,6 +20,7 @@ public class XlsReader {
     private XlsReader() {
     }
     private static final Logger logger = Logger.getLogger(XlsReader.class.getName());
+
     public static List<University> readXlsUniversities(String filePath) {
 
         List<University> universities = new ArrayList<>();

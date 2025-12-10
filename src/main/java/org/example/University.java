@@ -1,18 +1,34 @@
 package org.example;
 
 import com.google.gson.annotations.SerializedName;
+import org.example.Enum.StudyProfile;
+//import javax.xml.bind.annotation.XmlAccessorType;
+//import javax.xml.bind.annotation.XmlAccessType;
+//import javax.xml.bind.annotation.XmlElement;
+//import javax.xml.bind.annotation.XmlTransient;
 
+import jakarta.xml.bind.annotation.XmlAccessorType;
+import jakarta.xml.bind.annotation.XmlAccessType;
+import jakarta.xml.bind.annotation.XmlElement;
+import jakarta.xml.bind.annotation.XmlTransient;
+
+@XmlAccessorType(XmlAccessType.FIELD)
 public class University {
 @SerializedName("universityId")
+@XmlElement(name = "universityId")
     String id;
 @SerializedName("universityName")
+@XmlElement(name = "universityName")
     String fullName;
 @SerializedName("universityShortName")
+@XmlTransient
     String shortName;
 @SerializedName("foundation")
+@XmlTransient
     int yearOfFoundation;
 @SerializedName("profile")
-    StudyProfile mainProfile;
+@XmlElement(name = "universityProfile")
+StudyProfile mainProfile;
 
     public University() {
     }

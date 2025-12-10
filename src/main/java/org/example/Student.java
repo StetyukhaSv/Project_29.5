@@ -1,15 +1,29 @@
 package org.example;
 
 import com.google.gson.annotations.SerializedName;
+//import javax.xml.bind.annotation.XmlAccessorType;
+//import javax.xml.bind.annotation.XmlAccessType;
+//import javax.xml.bind.annotation.XmlElement;
+//import javax.xml.bind.annotation.XmlTransient;
 
+import jakarta.xml.bind.annotation.XmlAccessorType;
+import jakarta.xml.bind.annotation.XmlAccessType;
+import jakarta.xml.bind.annotation.XmlElement;
+import jakarta.xml.bind.annotation.XmlTransient;
+
+@XmlAccessorType(XmlAccessType.FIELD)
 public class Student {
     @SerializedName("studentName")
+    @XmlElement(name = "studentName")
     String fullName;
     @SerializedName("universityId")
+    @XmlElement(name = "universityId")
     String universityId;
     @SerializedName("course")
+    @XmlTransient
     int currentCourseNumber;
     @SerializedName("score")
+    @XmlElement(name = "avgScore")
     float avgExamScore;
 
     public Student() {

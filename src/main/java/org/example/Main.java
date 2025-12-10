@@ -15,6 +15,7 @@ import java.util.List;
 import java.util.logging.Level;
 import java.util.logging.LogManager;
 import java.util.logging.Logger;
+import java.util.Date;
 
 public class Main {
 
@@ -68,6 +69,15 @@ public class Main {
 //        });
         List<Statistics> statisticsList = StatisticsUtil.createStatisticsList(studentINFO, universityINFO);
         XlsWriter.statisticsWriter(statisticsList, "statisticsList.xlsx");
+
+        FullInfo fullInfo = new FullInfo()
+                .setStudentList(studentINFO)
+                .setUniversityList(universityINFO)
+                .setStatisticsList(statisticsList)
+                .setProcessDate(new Date());
+
+        XmlWriter.generateXmlReq(fullInfo);
+        JsonWriter.writeJsonReq(fullInfo);
 
         logger.log(Level.INFO, "The application is finished");
     }

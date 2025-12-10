@@ -1,7 +1,7 @@
 package org.example;
 
 import org.apache.commons.lang3.StringUtils;
-import org.apache.poi.util.StringUtil;
+import org.example.Enum.StudyProfile;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;
@@ -54,6 +54,7 @@ public class StatisticsUtil {
                     .average();
 
             statistics.setAvgExamScore(0);
+
 
             avgExamScore.ifPresent(score -> statistics.setAvgExamScore((float) BigDecimal.valueOf(score).setScale(2, RoundingMode.HALF_UP).doubleValue()));
         });
